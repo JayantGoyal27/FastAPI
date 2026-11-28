@@ -1,3 +1,7 @@
 print("this is a feature")
 def feature():
     print("this is a new feature in feature branch")
+
+def feature2():
+    print("this is a feature 2 in feature branch")
+feature()
