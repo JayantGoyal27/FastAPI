@@ -4,4 +4,7 @@ def feature():
 
 def feature2():
     print("this is a feature 2 in feature branch")
+
+def feature3():
+    print("this is a feature 3 in feature branch")
 feature()
